@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AVA 10 - Audio Visual Specialists</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Didact+Gothic&family=Offside&family=Roboto+Slab:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <!-- Hero Overlay -->
+    <div id="hero-overlay" class="hero-overlay">
+        <button id="close-hero" class="close-btn" aria-label="Close">×</button>
+        <div class="hero-content">
+            <h1 class="hero-title"><span class="hero-logo-main">AVA</span><span class="hero-logo-accent">10</span></h1>
+            <p class="hero-subtitle"><span class="hero-subtitle-text">Arte</span> | <span
+                    class="hero-subtitle-text">Visual</span> | <span class="hero-subtitle-text">Audio</span></p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-text">AVA<br><span class="logo-accent">10</span></span>
+            </div>
+            <div class="language-selector">
+                <span class="lang-option active">en</span>
+                <span class="lang-divider">|</span>
+                <span class="lang-option">es</span>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <!-- Navigation Menu (hidden by default) -->
+        <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="/en/services.html">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#ecosystem">Our Ecosystem</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Services Grid -->
+        <section class="services-grid" id="services-grid">
+            <!-- Photography Services -->
+            <div class="grid-item grid-item-large" data-type="carousel" data-service="photography">
+                <div class="carousel">
+                    <img src="../assets/images/photography-1.jpg" alt="Photography" class="carousel-image active">
+                    <img src="../assets/images/photography-2.jpg" alt="Photography" class="carousel-image">
+                    <img src="../assets/images/photography-3.jpg" alt="Photography" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Photography</h3>
+                </div>
+            </div>
+
+            <!-- Real Estate Photography -->
+            <div class="grid-item grid-item-portrait" data-type="carousel" data-service="real-estate">
+                <div class="carousel">
+                    <img src="../assets/images/real-estate-1.jpg" alt="Real Estate" class="carousel-image active">
+                    <img src="../assets/images/real-estate-2.jpg" alt="Real Estate" class="carousel-image">
+                    <img src="../assets/images/real-estate-3.jpg" alt="Real Estate" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Real Estate Photography</h3>
+                </div>
+            </div>
+
+            <!-- Food Photography -->
+            <div class="grid-item grid-item-medium" data-type="carousel" data-service="food">
+                <div class="carousel">
+                    <img src="../assets/images/food-1.jpg" alt="Food Photography" class="carousel-image active">
+                    <img src="../assets/images/food-2.jpg" alt="Food Photography" class="carousel-image">
+                    <img src="../assets/images/food-3.jpg" alt="Food Photography" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Food Photography</h3>
+                </div>
+            </div>
+
+            <!-- Contact Us Button -->
+            <div class="grid-filler grid-item-wide">
+                <div class="filler-content">
+                    <div class="filler-text">Contact Us</div>
+                </div>
+            </div>
+
+            <!-- Drone Videos -->
+            <div class="grid-item grid-item-wide" data-type="video" data-service="drone">
+                <video class="grid-video" muted loop>
+                    <source src="../assets/videos/3917702-uhd_2160_4096_25fps.mp4" type="video/mp4">
+                </video>
+                <div class="grid-overlay">
+                    <h3>Drone Videos</h3>
+                </div>
+            </div>
+
+            <!-- Website Photography -->
+            <div class="grid-item grid-item-medium" data-type="carousel" data-service="website">
+                <div class="carousel">
+                    <img src="../assets/images/website-1.jpg" alt="Website Photography" class="carousel-image active">
+                    <img src="../assets/images/website-2.jpg" alt="Website Photography" class="carousel-image">
+                    <img src="../assets/images/website-3.jpg" alt="Website Photography" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Website Photography</h3>
+                </div>
+            </div>
+
+            <!-- 360 Photos -->
+            <div class="grid-item grid-item-square" data-type="carousel" data-service="360">
+                <div class="carousel">
+                    <img src="../assets/images/360-1.jpg" alt="360 Photos" class="carousel-image active">
+                    <img src="../assets/images/360-2.jpg" alt="360 Photos" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>360° Photography</h3>
+                </div>
+            </div>
+
+            <!-- YouTube Production -->
+            <div class="grid-item grid-item-large" data-type="video" data-service="youtube">
+                <video class="grid-video" muted loop>
+                    <source src="../assets/videos/2894881-uhd_3840_2160_24fps.mp4" type="video/mp4">
+                </video>
+                <div class="grid-overlay">
+                    <h3>YouTube Production</h3>
+                </div>
+            </div>
+
+            <!-- Get Quote Button -->
+            <div class="grid-filler grid-item-square">
+                <div class="filler-content">
+                    <div class="filler-text">Get Quote</div>
+                </div>
+            </div>
+
+            <!-- Audio Engineering -->
+            <div class="grid-item grid-item-portrait" data-type="carousel" data-service="audio">
+                <div class="carousel">
+                    <img src="../assets/images/audio-1.jpg" alt="Audio Engineering" class="carousel-image active">
+                    <img src="../assets/images/audio-2.jpg" alt="Audio Engineering" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Audio Engineering</h3>
+                </div>
+            </div>
+
+            <!-- Conference AV Setup -->
+            <div class="grid-item grid-item-wide" data-type="carousel" data-service="conference">
+                <div class="carousel">
+                    <img src="../assets/images/conference-1.jpg" alt="Conference AV" class="carousel-image active">
+                    <img src="../assets/images/conference-2.jpg" alt="Conference AV" class="carousel-image">
+                    <img src="../assets/images/conference-3.jpg" alt="Conference AV" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Conference AV Setup</h3>
+                </div>
+            </div>
+
+            <!-- AI Videos -->
+            <div class="grid-item grid-item-medium" data-type="video" data-service="ai-video">
+                <video class="grid-video" muted loop>
+                    <source src="../assets/videos/15170714-uhd_3840_2160_60fps.mp4" type="video/mp4">
+                </video>
+                <div class="grid-overlay">
+                    <h3>AI Video Production</h3>
+                </div>
+            </div>
+
+            <!-- AI Images -->
+            <div class="grid-item grid-item-square" data-type="carousel" data-service="ai-images">
+                <div class="carousel">
+                    <img src="../assets/images/ai-1.jpg" alt="AI Images" class="carousel-image active">
+                    <img src="../assets/images/ai-2.jpg" alt="AI Images" class="carousel-image">
+                    <img src="../assets/images/ai-3.jpg" alt="AI Images" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>AI Image Generation</h3>
+                </div>
+            </div>
+
+            <!-- Product Photography -->
+            <div class="grid-item grid-item-portrait" data-type="carousel" data-service="product">
+                <div class="carousel">
+                    <img src="../assets/images/product-1.jpg" alt="Product Photography" class="carousel-image active">
+                    <img src="../assets/images/product-2.jpg" alt="Product Photography" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Product Photography</h3>
+                </div>
+            </div>
+
+            <!-- About Us Button -->
+            <div class="grid-filler grid-item-portrait">
+                <div class="filler-content">
+                    <div class="filler-text">About Us</div>
+                </div>
+            </div>
+
+            <!-- Event Videography -->
+            <div class="grid-item grid-item-large" data-type="video" data-service="events">
+                <video class="grid-video" muted loop>
+                    <source src="../assets/videos/1111421-hd_1920_1080_30fps.mp4" type="video/mp4">
+                </video>
+                <div class="grid-overlay">
+                    <h3>Event Videography</h3>
+                </div>
+            </div>
+
+            <!-- Corporate Videos -->
+            <div class="grid-item grid-item-medium" data-type="carousel" data-service="corporate">
+                <div class="carousel">
+                    <img src="../assets/images/corporate-1.jpg" alt="Corporate Videos" class="carousel-image active">
+                    <img src="../assets/images/corporate-2.jpg" alt="Corporate Videos" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Corporate Videos</h3>
+                </div>
+            </div>
+
+            <!-- Time Lapse -->
+            <div class="grid-item grid-item-wide" data-type="video" data-service="timelapse">
+                <video class="grid-video" muted loop>
+                    <source src="../assets/videos/12511591_1920_1080_30fps.mp4" type="video/mp4">
+                </video>
+                <div class="grid-overlay">
+                    <h3>Time Lapse</h3>
+                </div>
+            </div>
+
+            <!-- Portrait Photography -->
+            <div class="grid-item grid-item-square spare-square" data-type="carousel" data-service="portrait">
+                <div class="carousel">
+                    <img src="../assets/images/portrait-1.jpg" alt="Portrait Photography" class="carousel-image active">
+                    <img src="../assets/images/portrait-2.jpg" alt="Portrait Photography" class="carousel-image">
+                </div>
+                <div class="grid-overlay">
+                    <h3>Portrait Photography</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Footer Logo -->
+        <div class="footer-logo">
+            <span class="footer-logo-main">AVA</span>
+            <span class="footer-logo-accent">10</span>
+        </div>
+
+        <div class="footer-content">
+            <!-- Contact Locations -->
+            <div class="footer-section">
+                <h3 class="footer-title">Ireland
+
+                </h3>
+                <div class="contact-info">
+                    <p class="contact-item">
+                        Dun Laoghaire<br>Co. Dublin
+                    </p>
+                    <p class="contact-item">
+                        <a href="tel:+353123456789">+353 1 234 5678</a>
+                    </p>
+                    <p class="contact-item">
+                        <a href="mailto:ireland@ava10.com">dylan@ava10.com</a>
+                    </p>
+                    <p class="contact-item whatsapp-link">
+                        <a href="https://wa.me/353123456789" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="footer-title">Spain</h3>
+                <div class="contact-info">
+                    <p class="contact-item">
+                        Altea<br>Alicante
+                    </p>
+                    <p class="contact-item">
+                        <a href="tel:+34912345678">+34 91 234 5678</a>
+                    </p>
+                    <p class="contact-item">
+                        <a href="mailto:spain@ava10.com">salvador@ava10.com</a>
+                    </p>
+                    <p class="contact-item whatsapp-link">
+                        <a href="https://wa.me/34912345678" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#careers">Careers</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Services Links -->
+            <div class="footer-section">
+                <h3 class="footer-title">Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#photography">Photography</a></li>
+                    <li><a href="#videography">Videography</a></li>
+                    <li><a href="#drone">Drone Services</a></li>
+                    <li><a href="#audio">Audio Engineering</a></li>
+                    <li><a href="#ai">AI Production</a></li>
+                    <li><a href="#events">Event Coverage</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Social Links (centered above footer bottom) -->
+        <div class="footer-social">
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 AVA 10. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <span class="separator">|</span>
+                    <a href="#terms">Terms of Service</a>
+                    <span class="separator">|</span>
+                    <a href="#cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
