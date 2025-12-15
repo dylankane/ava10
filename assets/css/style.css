@@ -385,6 +385,7 @@ p {
     height: 100%;
     object-fit: cover;
     display: block;
+    transition: opacity 0.3s ease;
 }
 
 /* Grid Overlay */
@@ -450,14 +451,23 @@ p {
     }
 }
 
-/* Hide portrait photography on very large screens where it would be alone */
+/* Gallery element sizing - full width by default */
+.grid-filler-gallery {
+    grid-column: 1 / -1;
+}
+
+/* Large screens: spare-square wider, gallery fills remaining space */
 @media (min-width: 1110px) {
     .spare-square {
-        display: none;
+        grid-column: span 2;
+    }
+
+    .grid-filler-gallery {
+        grid-column: span 3;
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 890px) {
     .navbar {
         padding: 1rem 1.5rem;
     }

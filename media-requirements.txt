@@ -1,0 +1,158 @@
+AVA 10 - MEDIA REQUIREMENTS REFERENCE
+======================================
+
+This document lists all media elements needed for the website grid,
+including the required aspect ratios for each screen size.
+
+IMPORTANT: Each screen size requires a SEPARATE media file!
+If a carousel has 3 images and needs different ratios for each 
+screen size, you need 9 TOTAL images (3 per size).
+
+SCREEN SIZES:
+- Small: Mobile phones (≤480px width)
+- Medium: Tablets (481px - 890px width)  
+- Large: Desktop (>890px width)
+
+ASPECT RATIOS:
+- Square: 1x1 ratio
+- Portrait: 1x2 ratio (tall)
+- Landscape: 2x1 ratio (wide)
+
+======================================
+MEDIA ELEMENTS
+======================================
+
+1. FOOD PHOTOGRAPHY - Carousel (3 Images per size)
+   Small  - 1x1 - Square     (3 square images)
+   Medium - 1x1 - Square     (same as Small, can reuse)
+   Large  - 1x1 - Square     (same as Small, can reuse)
+   >>> TOTAL: 3 images (all same ratio)
+
+2. FOOD VIDEOGRAPHY - Video
+   Small  - 1x1 - Square     (1 square video)
+   Medium - 1x2 - Portrait   (1 portrait video)
+   Large  - 1x2 - Portrait   (same as Medium, can reuse)
+   >>> TOTAL: 2 videos (1 square + 1 portrait)
+
+3. PHOTOGRAPHY - Carousel (3 Images per size)
+   Small  - 1x1 - Square     (3 square images)
+   Medium - 1x1 - Square     (same as Small, can reuse)
+   Large  - 1x1 - Square     (same as Small, can reuse)
+   >>> TOTAL: 3 images (all same ratio)
+
+4. DRONE VIDEOS - Video
+   Small  - 1x1 - Square     (1 square video)
+   Medium - 2x1 - Landscape  (1 landscape video)
+   Large  - 2x1 - Landscape  (same as Medium, can reuse)
+   >>> TOTAL: 2 videos (1 square + 1 landscape)
+
+5. VIDEOGRAPHY - Video
+   Small  - 1x1 - Square     (1 square video)
+   Medium - 1x1 - Square     (same as Small, can reuse)
+   Large  - 1x1 - Square     (same as Small, can reuse)
+   >>> TOTAL: 1 video (all same ratio)
+
+6. 360 PHOTOGRAPHY - Carousel (3 Images per size)
+   Small  - 1x1 - Square     (3 square images)
+   Medium - 1x1 - Square     (same as Small, can reuse)
+   Large  - 1x1 - Square     (same as Small, can reuse)
+   >>> TOTAL: 3 images (all same ratio)
+
+7. YOUTUBE PRODUCTION - Video
+   Small  - 1x1 - Square     (1 square video)
+   Medium - 1x1 - Square     (same as Small, can reuse)
+   Large  - 1x1 - Square     (same as Small, can reuse)
+   >>> TOTAL: 1 video (all same ratio)
+
+8. AUDIO ENGINEERING - Carousel (3 Images per size)
+   Small  - 1x1 - Square     (3 square images)
+   Medium - 1x2 - Portrait   (3 portrait images)
+   Large  - 1x2 - Portrait   (same as Medium, can reuse)
+   >>> TOTAL: 6 images (3 square + 3 portrait)
+
+9. REAL ESTATE PHOTOGRAPHY - Carousel (3 Images per size)
+   Small  - 1x1 - Square     (3 square images)
+   Medium - 2x1 - Landscape  (3 landscape images)
+   Large  - 2x1 - Landscape  (same as Medium, can reuse)
+   >>> TOTAL: 6 images (3 square + 3 landscape)
+
+10. REAL ESTATE VIDEOGRAPHY - Video
+    Small  - 1x1 - Square     (1 square video)
+    Medium - 1x1 - Square     (same as Small, can reuse)
+    Large  - 1x1 - Square     (same as Small, can reuse)
+    >>> TOTAL: 1 video (all same ratio)
+
+11. PRODUCT PHOTOGRAPHY - Carousel (3 Images per size)
+    Small  - 1x1 - Square     (3 square images)
+    Medium - 1x1 - Square     (same as Small, can reuse)
+    Large  - 1x1 - Square     (same as Small, can reuse)
+    >>> TOTAL: 3 images (all same ratio)
+
+12. AI IMAGE ENHANCEMENT - Carousel (3 Images per size)
+    Small  - 1x1 - Square     (3 square images)
+    Medium - 1x2 - Portrait   (3 portrait images)
+    Large  - 1x2 - Portrait   (same as Medium, can reuse)
+    >>> TOTAL: 6 images (3 square + 3 portrait)
+
+13. WEB MEDIA CONTENT - Video
+    Small  - 1x1 - Square     (1 square video)
+    Medium - 1x1 - Square     (same as Small, can reuse)
+    Large  - 1x1 - Square     (same as Small, can reuse)
+    >>> TOTAL: 1 video (all same ratio)
+
+14. AI AUDIO ENHANCEMENT - Carousel (3 Images per size)
+    Small  - 1x1 - Square     (3 square images)
+    Medium - 1x1 - Square     (same as Small, can reuse)
+    Large  - 1x1 - Square     (same as Small, can reuse)
+    >>> TOTAL: 3 images (all same ratio)
+
+15. AI VIDEO - Video
+    Small  - 1x1 - Square     (1 square video)
+    Medium - 2x1 - Landscape  (1 landscape video)
+    Large  - 2x1 - Landscape  (same as Medium, can reuse)
+    >>> TOTAL: 2 videos (1 square + 1 landscape)
+
+16. PORTRAIT PHOTOGRAPHY - Carousel (3 Images per size)
+    Small  - 1x1 - Square     (3 square images)
+    Medium - 1x1 - Square     (same as Small, can reuse)
+    Large  - 2x1 - Landscape  (3 landscape images)
+    >>> TOTAL: 6 images (3 square + 3 landscape)
+
+======================================
+GRAND TOTAL SUMMARY
+======================================
+
+IMAGES NEEDED:
+- Food Photography:        3 square (1x1)
+- Photography:             3 square (1x1)
+- 360 Photography:         3 square (1x1)
+- Audio Engineering:       3 square (1x1) + 3 portrait (1x2)
+- Real Estate Photography: 3 square (1x1) + 3 landscape (2x1)
+- Product Photography:     3 square (1x1)
+- AI Image Enhancement:    3 square (1x1) + 3 portrait (1x2)
+- AI Audio Enhancement:    3 square (1x1)
+- Portrait Photography:    3 square (1x1) + 3 landscape (2x1)
+-----------------------------------------
+TOTAL IMAGES:              39 images
+
+VIDEOS NEEDED:
+- Food Videography:        1 square (1x1) + 1 portrait (1x2)
+- Drone Videos:            1 square (1x1) + 1 landscape (2x1)
+- Videography:             1 square (1x1)
+- YouTube Production:      1 square (1x1)
+- Real Estate Videography: 1 square (1x1)
+- Web Media Content:       1 square (1x1)
+- AI Video:                1 square (1x1) + 1 landscape (2x1)
+-----------------------------------------
+TOTAL VIDEOS:              10 videos
+
+======================================
+NOTES
+======================================
+
+- When ratios are the same across sizes, you can reuse the same file
+- All media should be high resolution for quality display
+- Videos should be in .webm format for web optimization
+- Images should be in .jpg or .png format
+- File naming suggestion: 
+  food-1-square.jpg, food-1-portrait.jpg, food-1-landscape.jpg
